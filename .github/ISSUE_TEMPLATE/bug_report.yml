@@ -1,0 +1,62 @@
+name: Bug report
+description: Report something in PerfectShift that is not working as expected.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+
+        Short reports are fine. If you only know part of the information, submit what you have.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: What release were you using, if you know?
+      placeholder: v0.1.0
+    validations:
+      required: false
+  - type: textarea
+    id: summary
+    attributes:
+      label: What went wrong?
+      description: A short description of the problem.
+      placeholder: The beep fired late, or it never played at all.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing when it happened?
+      description: Simple steps or a quick description is enough.
+      placeholder: |
+        1. Started iRacing
+        2. Joined a session
+        3. Ran a few laps
+        4. ...
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+      placeholder: I expected the shift cue to play near my configured target RPM.
+    validations:
+      required: false
+  - type: input
+    id: context
+    attributes:
+      label: Car / track / conditions (optional)
+      placeholder: Ferrari 296 GT3, Road Atlanta, dry
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra details (optional)
+      description: Logs, screenshots, settings notes, or anything else that might help.
+      placeholder: Paste anything useful here.
+    validations:
+      required: false

@@ -1,0 +1,43 @@
+name: Feature request
+description: Suggest a new idea or improvement for PerfectShift.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion.
+
+        Rough ideas are fine. You do not need to fully design the feature before opening an issue.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve for you?
+      description: Tell us what is missing or frustrating today.
+      placeholder: In VR I want a clearer cue when...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to happen?
+      description: Describe the feature in plain language.
+      placeholder: Add an option to...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this be useful?
+      placeholder: This would help because...
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Extra context (optional)
+      description: Car, track, setup, examples, screenshots, or links.
+      placeholder: Anything else that would help explain the request.
+    validations:
+      required: false
